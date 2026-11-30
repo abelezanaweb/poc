@@ -16,7 +16,7 @@ document.getElementById('go').addEventListener('click', async () => {
 });
 
 // mostrar a resposta como se fosse navegação (opção 2a)
-window.open(URL.createObjectURL(blob));
+window.open(URL.createObjectURL(await r.blob()));
   } catch (err) {
     console.error('falhou:', err);   // erros de CORS e de rede aparecem aqui
   }
